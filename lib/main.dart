@@ -70,7 +70,7 @@ class MyApp extends StatelessWidget {
             locale: DevicePreview.locale(context),
             builder: DevicePreview.appBuilder,
 
-            theme: getLightTheme(),
+            theme: getDarkTheme(),
             darkTheme: getDarkTheme(),
             themeMode: mode.themeMode,
 
